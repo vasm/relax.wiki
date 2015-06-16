@@ -32,6 +32,7 @@ In case of error:
 
 Possible errors:
 
-| Error code | Description |
-|-----------:|------------:|
-| 1 | Account name is already taken |
+| *Error code* | *Description*                 |
+|:-------------|:------------------------------|
+| 1            | Account name is already taken |
+| 2            | Password is too short (must be 8 characters at least) |
