@@ -73,3 +73,39 @@ Error codes:
 |:-------------|:------------------------------|
 | 1            | Account does not exist        |
 | 2            | Wrong password                |
+
+
+### Password update
+
+    POST /v0/account/auth HTTP/1.1
+    Content-Type: application/json
+    
+    {
+        "oldPassword": "<password>",
+        "password": "<password>"
+    }
+
+
+#### Possible responses
+
+In case of successful logging in:
+
+    HTTP/1.1 204 No Content
+    
+In case of failed login attempt:
+
+    HTTP/1.1 400 Bad Request
+    Content-Type: application/json
+    
+    {
+        "code": <integer code>,
+        "reason": "reason description"
+    }
+
+Error codes:
+
+| *Error code* | *Description*                 |
+|:-------------|:------------------------------|
+| 1            | Wrong old password            |
+| 2            | New password is too short     |
+
